@@ -5,7 +5,7 @@ name = "Rocket.Chat"
 description.en = "Team collaboration communication platform"
 description.fr = "Plateforme de communication collaborative en équipe"
 
-version = "9.0.0~ynh1"
+version = "9.1.3~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -50,8 +50,8 @@ ram.runtime = "50M"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://releases.rocket.chat/9.0.0/download"
-        sha256 = "490f6d02819ef282948caf1585ebc230e6d56233a124ed5090af18588373c8d7"
+        url = "https://releases.rocket.chat/9.1.3/download"
+        sha256 = "9678d3e3fb919fbc5f8d99596c206de43cd8131eaddded9255fe085c48e8e8cf"
         in_subdir = true
         extract = true
         rename = "rocket.chat.tgz"
